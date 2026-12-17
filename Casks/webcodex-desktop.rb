@@ -1,9 +1,9 @@
 cask "webcodex-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.5.1"
-  sha256 arm:   "6dd1a960ff522d8d56920aa9c0e9fc990dadceb30d60838524387d8ad2895beb",
-         intel: "189553702b9710db376301aacdee64ccbafd5d6181fb37e178bbcf8366fbc8db"
+  version "0.5.2"
+  sha256 arm:   "fb5a85579457ece6d029ef0dfb4235d2f00f9ce2251dd2d77cba9a8776438988",
+         intel: "985493bccdde3df796897bf75412d9dbab8c59e6ebbab0ad19332e1004b7cc13"
 
   url "https://github.com/yyjeqhc/webcodex/releases/download/v#{version}/webcodex-desktop-v#{version}-darwin-#{arch}.dmg"
   name "WebCodex Desktop"
